@@ -27,7 +27,7 @@ CHAT_ID       = "7416753891"
 # ---- ৪ সেকেন্ড per upload = 15/min, safely under 20/min Telegram limit ----
 RATE_LIMIT_INTERVAL = 4.0
 
-PHOTO_DOC_WORKERS = 5
+PHOTO_DOC_WORKERS = 15
 VIDEO_WORKERS     = 3
 
 PHOTO_INLINE_EXT    = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
