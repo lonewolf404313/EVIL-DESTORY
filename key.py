@@ -1,1 +1,3 @@
-
+APPROVED_KEYS = [
+       "3NEUWT?35KEP723",
+]
